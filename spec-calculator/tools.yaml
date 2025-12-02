@@ -1,0 +1,9 @@
+# Registers all the available tools (operations) for the calculator.
+tools:
+  - include: operations/add.yaml
+  - include: operations/subtract.yaml
+  - include: operations/multiply.yaml
+  - include: operations/divide.yaml
+  - include: operations/power.yaml
+  - include: operations/sqrt.yaml
+  - include: operations/mod.yaml

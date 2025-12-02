@@ -1,0 +1,17 @@
+# Specification for the 'sqrt' operation.
+
+CONSTITUTION:
+  # Adherence to project principles for this tool.
+
+SPECIFY:
+  # Detailed requirements for the 'sqrt' tool.
+  - # (Corresponds to spec.md content for this tool)
+
+PLAN:
+  # Implementation plan for the 'sqrt' tool.
+
+TASK:
+  # Break down of tasks to implement the 'sqrt' tool.
+
+IMPLEMENTATION:
+  # Code or configuration for the 'sqrt' tool.

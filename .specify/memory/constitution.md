@@ -1,55 +1,48 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Project Constitution: Calculator
 
-## Core Principles
+This document outlines the principles, standards, and conventions for the development of this calculator application. Adhering to these guidelines ensures a high-quality, maintainable, and robust product.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 1. Guiding Principles
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+- **Accuracy**: Calculations must be correct and precise. All arithmetic operations should follow standard mathematical rules.
+- **Usability**: The calculator must be intuitive and easy to use for its target audience.
+- **Performance**: The application should be responsive, with calculations performed instantly from the user's perspective.
+- **Maintainability**: The codebase should be clean, well-documented, and easy to modify or extend.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+## 2. Code Quality
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+- **Language & Style**: All code should follow the standard style guide for the programming language used (e.g., PEP 8 for Python, Google Java Style Guide for Java, Prettier/ESLint for JavaScript).
+- **Linting**: A linter will be configured and used to automatically enforce code style and catch common errors. All code must pass linting checks before being committed.
+- **Comments**: Write comments to explain the *why*, not the *what*. Focus on complex logic, business rules, or workarounds.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## 3. Architecture
 
-### [PRINCIPLE_6_NAME]
+- **Separation of Concerns**: The core calculation logic must be completely decoupled from the user interface (UI).
+  - **Logic Layer**: Contains the mathematical operations and state management.
+  - **Presentation Layer (UI)**: Responsible for displaying numbers, buttons, and results.
+- **Modularity**: The application should be built from small, focused components (e.g., a `Button` component, a `Display` component, a `CalculatorEngine` module).
 
+## 4. Testing
 
-[PRINCIPLE__DESCRIPTION]
+- **Unit Tests**: Every individual function or component in the calculation engine must have comprehensive unit tests. This includes tests for:
+  - Basic arithmetic operations (add, subtract, multiply, divide).
+  - Edge cases (e.g., division by zero, large numbers, floating-point precision).
+  - State changes (e.g., clearing the input).
+- **Integration Tests**: Tests should verify that the UI components interact correctly with the calculation engine.
+- **Test Coverage**: Aim for a minimum of 90% unit test coverage for the core logic layer.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## 5. User Interface (UI/UX)
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- **Clarity**: The layout should be clean and uncluttered. Buttons should be clearly labeled.
+- **Feedback**: The UI must provide immediate visual feedback for user actions (e.g., button presses).
+- **Accessibility**: The application should be accessible, following WCAG guidelines (e.g., sufficient color contrast, keyboard navigation).
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## 6. Error Handling
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- **Invalid Operations**: The calculator must gracefully handle undefined operations, such as division by zero, and display a clear error message to the user (e.g., "Error" or "Cannot divide by zero").
+- **Invalid Input**: The UI should prevent the user from entering invalid sequences of characters or operations.
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## 7. Dependencies
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+- **Minimize Dependencies**: Only add third-party libraries when absolutely necessary.
+- **Approval**: Any new dependency must be reviewed and approved by the team. The focus is on choosing well-maintained and reputable libraries.

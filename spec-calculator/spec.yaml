@@ -1,0 +1,4 @@
+# Main entrypoint for the calculator specification.
+# This file defines the overall structure and components of the calculator.
+version: 1.0
+entrypoint: tools.yaml

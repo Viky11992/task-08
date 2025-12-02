@@ -31,7 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Principle 1: Strict SpecKit Formatting**: Does this plan adhere to the 5-section SpecKit format for all components?
 
 ## Project Structure
 
