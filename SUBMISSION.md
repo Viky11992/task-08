@@ -421,4 +421,8 @@ Here are the commands you can run to generate output for screenshots:
     ```
     *(Expected Output: Error: Square root of negative number)*
 
-
+---
+![ADD](image.png)
+![SUBTRECT](image-1.png)
+![MULTIPLY](image-2.png)
+![DIVID](image-3.png)
